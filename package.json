@@ -1,0 +1,25 @@
+{
+  "name": "taskflow-api",
+  "version": "1.0.0",
+  "description": "Task management backend service",
+  "main": "src/server.ts",
+  "scripts": {
+    "start": "ts-node src/server.ts",
+    "dev": "nodemon --exec ts-node src/server.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "pg": "^8.11.0",
+    "jsonwebtoken": "^9.0.0",
+    "ws": "^8.14.0",
+    "node-cron": "^3.0.0",
+    "nodemailer": "^6.9.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "ts-node": "^10.9.0",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.10.0"
+  }
+}
